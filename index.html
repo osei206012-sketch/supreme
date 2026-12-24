@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SUPREME ELECTRICAL WORKS,ELECTRICAL REWINDER AND SOLAR INSTALLATION ESTIMATE</title>
+<title>SUPREME ELECTRICAL WORKS, ELECTRICAL REWINDER AND SOLAR INSTALLATION ESTIMATE</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -111,7 +111,7 @@
 <div class="sheet">
   <header>
     <button class="btn dark small top-btn no-print" id="pdfTop">Download PDF</button>
-    <h1>SUPREME ELECTRICAL WORKS AND ELECTRICAL REWINDER ESTIMATE</h1>
+    <h1>SUPREME ELECTRICAL WORKS, ELECTRICAL REWINDER AND SOLAR INSTALLATION ESTIMATE</h1>
     <p>All amounts in Ghana cedis (GH₵). Amount = Quantity × Rate, less depreciation. Workmanship is added to the subtotal.</p>
   </header>
 
@@ -242,8 +242,8 @@ function makePdf({ project, client, date, rows, subtotal, workLabel, work, total
   // page 1 heading
   newPage();
   rect(0, H - 10, W, 10, GOLD);
-  T(M, H - 46, "SUPREME ELECTRICAL WORKS AND", 17, { bold: true, color: INK });
-  T(M, H - 66, "ELECTRICAL REWINDER ESTIMATE", 17, { bold: true, color: INK });
+  T(M, H - 46, "SUPREME ELECTRICAL WORKS, ELECTRICAL REWINDER", 16, { bold: true, color: INK });
+  T(M, H - 66, "AND SOLAR INSTALLATION ESTIMATE", 16, { bold: true, color: INK });
   T(M, H - 84, "All amounts in Ghana cedis (GHS). Amount = Quantity x Rate, less depreciation. Workmanship added to subtotal.", 9, { color: GREY });
   T(M, H - 110, "Project:", 10, { bold: true });
   T(M + 50, H - 110, project || "-", 10);
